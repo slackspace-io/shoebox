@@ -303,10 +303,10 @@
   resolved "https://registry.yarnpkg.com/@fontsource/caveat/-/caveat-6.0.1.tgz#6a7dcc7e68f375b1ca6fdf698a8608c2e4aed0d0"
   integrity sha512-0PrZRH4CLrUEo4xCzqQK8xIRxY+zl7ZrJiN4y117TvqEDR2ft2VmHoFgqaw0BoFvw/P8K0MeXi3gCcx9i2ubeA==
 
-"@fontsource/dm-sans@^5.3.1":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@fontsource/dm-sans/-/dm-sans-5.3.1.tgz#34b14bea04c04c26533dd38c85419a745316101b"
-  integrity sha512-qe5M3z4+aqz7XsfqUCCNnLDnjb1K/NbejQMdgtEECgT2skQLzFpStZrJFPkNRUoNhZaejt6xba57uA+FRyEzJg==
+"@fontsource/dm-sans@^6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/dm-sans/-/dm-sans-6.0.1.tgz#10f5709553f6b010a744f820ab057cffc4b8514a"
+  integrity sha512-OBFc/BHrlh1SaGgEliQilYCUuVUmqfG7YVGDm0DL7HJcj/4QldvYta0kMwc8xYf3Ok6AQyULg9jtJN1713SNuA==
 
 "@jridgewell/gen-mapping@^0.3.12":
   version "0.3.13"
