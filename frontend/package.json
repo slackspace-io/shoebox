@@ -6,7 +6,7 @@
     "@chakra-ui/react": "^2.8.2",
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
-    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/caveat": "^6.0.1",
     "@fontsource/dm-sans": "^5.3.1",
     "axios": "^1.23.0",
     "framer-motion": "^15.0.3",
